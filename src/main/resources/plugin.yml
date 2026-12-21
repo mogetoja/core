@@ -1,0 +1,370 @@
+name: KranMCCore
+version: 1.0.0
+main: pl.kranmc.core.KranMCCore
+api-version: '1.21'
+author: KranMC
+description: KranMC Core - komendy, bany, backupy, awanse i reszta w jednym pluginie
+softdepend:
+- LuckPerms
+loadbefore:
+- Essentials
+- EssentialsX
+commands:
+  tp:
+    description: Teleportuje do gracza lub na koordynaty
+    usage: /tp <nick> | /tp <nick> <nick2> | /tp <x> <y> <z> | /tp <nick> <x> <y> <z>
+    permission: krancore.komendy.tp
+  gm:
+    description: Zmienia tryb gry (0-3)
+    usage: /gm <0|1|2|3> [nick]
+    permission: krancore.komendy.gm
+  fly:
+    description: Wlacza lub wylacza latanie
+    usage: /fly [nick]
+    permission: krancore.komendy.fly
+  flyspeed:
+    description: Ustawia predkosc latania (1-10)
+    usage: /flyspeed <1-10> [nick]
+    permission: krancore.komendy.flyspeed
+  vanish:
+    description: Calkowicie ukrywa Cie przed innymi graczami
+    usage: /vanish [nick]
+    permission: krancore.komendy.vanish
+  god:
+    description: Wlacza lub wylacza tryb niesmiertelnosci
+    usage: /god [nick]
+    permission: krancore.komendy.god
+  msg:
+    description: Wysyla prywatna wiadomosc
+    usage: /msg <nick> <wiadomosc>
+    aliases:
+    - tell
+    - w
+    - m
+    - whisper
+    - pm
+    permission: krancore.komendy.msg
+  r:
+    description: Odpowiada na ostatnia prywatna wiadomosc
+    usage: /r <wiadomosc>
+    aliases:
+    - reply
+    permission: krancore.komendy.r
+  repair:
+    description: Naprawia przedmiot w rece albo wszystkie (all)
+    usage: /repair | /repair all
+    permission: krancore.komendy.repair
+  ban:
+    description: Banuje gracza na stale
+    usage: /ban <nick> [powod]
+    permission: krancore.komendy.ban
+  banip:
+    description: Banuje adres IP na stale
+    usage: /banip <nick|ip> [powod]
+    aliases:
+    - ban-ip
+    permission: krancore.komendy.banip
+  tempban:
+    description: Banuje gracza na czas
+    usage: /tempban <nick> <czas> [powod]
+    permission: krancore.komendy.tempban
+  tempbanip:
+    description: Banuje adres IP na czas
+    usage: /tempbanip <nick|ip> <czas> [powod]
+    permission: krancore.komendy.tempbanip
+  unban:
+    description: Zdejmuje bana (nick lub IP)
+    usage: /unban <nick|ip>
+    aliases:
+    - unbanip
+    - pardon
+    - pardon-ip
+    permission: krancore.komendy.unban
+  mute:
+    description: Wycisza gracza na stale
+    usage: /mute <nick> [powod]
+    permission: krancore.komendy.mute
+  tempmute:
+    description: Wycisza gracza na czas
+    usage: /tempmute <nick> <czas> [powod]
+    permission: krancore.komendy.tempmute
+  tempmuteip:
+    description: Wycisza adres IP na czas
+    usage: /tempmuteip <nick|ip> <czas> [powod]
+    permission: krancore.komendy.tempmuteip
+  unmute:
+    description: Zdejmuje wyciszenie (nick lub IP)
+    usage: /unmute <nick|ip>
+    permission: krancore.komendy.unmute
+  chatcooldown:
+    description: Przeladuj konfiguracje ChatCooldown
+    usage: /chatcooldown reload
+    permission: krancore.chatcooldown.reload
+  invsee:
+    description: Otwiera ekwipunek gracza z mozliwoscia edycji
+    usage: /invsee <gracz>
+    permission: krancore.invsee.use
+  dajeve:
+    description: Daje item eve graczowi
+    usage: /dajeve <nick> <nazwa> [ilosc]
+  adajeve:
+    description: Zarzadzanie itemami eve
+    usage: /adajeve <dodaj|usun|lista> [nazwa]
+  dajmiecz:
+    description: Daje miecz graczowi
+    usage: /dajmiecz <nick> <nazwa/liczba> [ilosc]
+  adajmiecz:
+    description: Zarzadzanie mieczami
+    usage: /adajmiecz <dodaj|usun|lista> [nazwa/liczba]
+  dajtoolsy:
+    description: Daje toolsy graczowi
+    usage: /dajtoolsy <nick> <nazwa/liczba> [ilosc]
+  adajtoolsy:
+    description: Zarzadzanie toolsami
+    usage: /adajtoolsy <dodaj|usun|lista> [nazwa/liczba]
+  dajseta:
+    description: Daje seta graczowi
+    usage: /dajseta <nick> <nazwa/liczba> [ilosc]
+  adajseta:
+    description: Zarzadzanie setami
+    usage: /adajseta <dodaj|usun|lista> [nazwa/liczba]
+  dajbanie:
+    description: Daje banie (glowe gracza) z seta
+    usage: /dajbanie <nick> <nazwa/liczba> [ilosc]
+  dajklate:
+    description: Daje klate z seta
+    usage: /dajklate <nick> <nazwa/liczba> [ilosc]
+  dajspodnie:
+    description: Daje spodnie z seta
+    usage: /dajspodnie <nick> <nazwa/liczba> [ilosc]
+  dajbuty:
+    description: Daje buty z seta
+    usage: /dajbuty <nick> <nazwa/liczba> [ilosc]
+  betatesty:
+    description: Otwiera menu betatestów
+    usage: /betatesty
+  abetatesty:
+    description: Edytor itemów betatestów (admin)
+    usage: /abetatesty
+    permission: krancore.betatesty.admin
+  addcommand:
+    description: Otwiera GUI tworzenia komend
+    usage: /addcommand
+    permission: krancore.addcommand.admin
+  delcommand:
+    description: Usuwa stworzona komende
+    usage: /delcommand <nazwa>
+    permission: krancore.addcommand.admin
+  sprawdz:
+    description: Sprawdzanie gracza
+    usage: /sprawdz <gracz> lub /sprawdz <cheaty|czysty|brakwspolpracy> <gracz>
+    permission: krancore.sprawdzanie.sprawdz
+  ustawmiejscesprawdzania:
+    description: Ustawia miejsce sprawdzania
+    permission: krancore.sprawdzanie.ustaw
+  ustawczasbana:
+    description: Ustawia czas bana
+    usage: /ustawczasbana <cheaty|brakwspolpracy|przyznanie> <czas|perm>
+    permission: krancore.sprawdzanie.ustaw
+  ustawmiejsceczystego:
+    description: Ustawia miejsce dla czystych graczy
+    permission: krancore.sprawdzanie.ustaw
+  backup:
+    description: Menu backupow smierci gracza (administracja)
+    usage: /backup <nick>
+    permission: krancore.backup.nadaj
+  backup-odbierz:
+    description: Odbierz backup nadany przez administratora
+    usage: /backup-odbierz
+    permission: krancore.backup.odbierz
+  backup-verify:
+    description: Weryfikacja backupow czekajacych na potwierdzenie (administracja)
+    usage: /backup-verify
+    permission: krancore.backup.verify
+  backup-history:
+    description: Historia backupow gracza (kto nadal, zweryfikowal, wyslal do weryfikacji)
+    usage: /backup-history <nick>
+    permission: krancore.backup.history
+  awansuj:
+    description: Awansuje gracza na wybrana wyzsza range i pokazuje title
+    usage: /awansuj <nick> <ranga>
+    permission: krancore.awansuj.use
+  degraduj:
+    description: Degraduje gracza na wybrana nizsza range i pokazuje title
+    usage: /degraduj <nick> <ranga>
+    permission: krancore.awansuj.use
+permissions:
+  krancore.komendy.tp:
+    description: Uzywanie /tp
+    default: op
+  krancore.komendy.gm:
+    description: Uzywanie /gm
+    default: op
+  krancore.komendy.gm.others:
+    description: /gm na innych graczach
+    default: op
+  krancore.komendy.fly:
+    description: Uzywanie /fly
+    default: op
+  krancore.komendy.fly.others:
+    description: /fly na innych graczach
+    default: op
+  krancore.komendy.flyspeed:
+    description: Uzywanie /flyspeed
+    default: op
+  krancore.komendy.flyspeed.others:
+    description: /flyspeed na innych graczach
+    default: op
+  krancore.komendy.vanish:
+    description: Uzywanie /vanish
+    default: op
+  krancore.komendy.vanish.others:
+    description: /vanish na innych graczach
+    default: op
+  krancore.komendy.god:
+    description: Uzywanie /god
+    default: op
+  krancore.komendy.god.others:
+    description: /god na innych graczach
+    default: op
+  krancore.komendy.vanish.bypass:
+    description: Widzenie graczy w vanish
+    default: op
+  krancore.komendy.msg:
+    description: Uzywanie /msg
+    default: true
+  krancore.komendy.r:
+    description: Uzywanie /r
+    default: true
+  krancore.komendy.repair:
+    description: Uzywanie /repair (przedmiot w rece)
+    default: op
+  krancore.komendy.repair.all:
+    description: Uzywanie /repair all
+    default: op
+  krancore.komendy.ban:
+    description: Uzywanie /ban
+    default: op
+  krancore.komendy.banip:
+    description: Uzywanie /banip
+    default: op
+  krancore.komendy.tempban:
+    description: Uzywanie /tempban
+    default: op
+  krancore.komendy.tempbanip:
+    description: Uzywanie /tempbanip
+    default: op
+  krancore.komendy.unban:
+    description: Uzywanie /unban
+    default: op
+  krancore.komendy.mute:
+    description: Uzywanie /mute
+    default: op
+  krancore.komendy.tempmute:
+    description: Uzywanie /tempmute
+    default: op
+  krancore.komendy.tempmuteip:
+    description: Uzywanie /tempmuteip
+    default: op
+  krancore.komendy.unmute:
+    description: Uzywanie /unmute
+    default: op
+  krancore.chatcooldown.bypass:
+    description: Pomija cooldown na czacie
+    default: op
+  krancore.chatcooldown.reload:
+    description: Pozwala przeladowac konfiguracje
+    default: op
+  krancore.invsee.use:
+    description: Podglad ekwipunku
+    default: op
+  krancore.invsee.edit:
+    description: Edycja ekwipunku (itemy, armor, offhand, crafting)
+    default: op
+  krancore.dajitemy.daj:
+    description: Uzywanie komend /daj...
+    default: op
+  krancore.dajitemy.admin:
+    description: Uzywanie komend /adaj...
+    default: op
+  krancore.betatesty.admin:
+    description: Dostęp do /abetatesty
+    default: op
+  krancore.addcommand.admin:
+    description: Tworzenie i usuwanie komend
+    default: op
+  krancore.sprawdzanie.sprawdz:
+    default: op
+  krancore.sprawdzanie.ustaw:
+    default: op
+  krancore.backup.nadaj:
+    description: Komenda /backup - nadawanie, cofanie nadania i podglad backupow gracza
+    default: op
+  krancore.backup.odbierz:
+    description: Komenda /backup-odbierz - odbieranie nadanych backupow
+    default: true
+  krancore.backup.verify:
+    description: Komenda /backup-verify - potwierdzanie, odrzucanie i podglad backupow do weryfikacji
+    default: op
+  krancore.backup.verify.bypass:
+    description: Backupy nadawane przez te osobe nie wymagaja weryfikacji
+    default: op
+  krancore.backup.history:
+    description: Komenda /backup-history - historia backupow gracza
+    default: op
+  krancore.backup.alerts:
+    description: Widzi na czacie informacje o nadaniach, odbiorach i weryfikacjach backupow
+    default: op
+  krancore.awansuj.use:
+    description: Pozwala uzywac /awansuj i /degraduj
+    default: op
+  krancore.awansuj.bypass:
+    description: Zwalnia z limitu rang (mozna nadawac rangi wyzsze od swojej) - tylko dla wlascicieli
+    default: false
+  krancore.*:
+    description: Wszystkie permisje KranMC Core
+    default: op
+    children:
+      krancore.komendy.tp: true
+      krancore.komendy.gm: true
+      krancore.komendy.gm.others: true
+      krancore.komendy.fly: true
+      krancore.komendy.fly.others: true
+      krancore.komendy.flyspeed: true
+      krancore.komendy.flyspeed.others: true
+      krancore.komendy.vanish: true
+      krancore.komendy.vanish.others: true
+      krancore.komendy.god: true
+      krancore.komendy.god.others: true
+      krancore.komendy.vanish.bypass: true
+      krancore.komendy.msg: true
+      krancore.komendy.r: true
+      krancore.komendy.repair: true
+      krancore.komendy.repair.all: true
+      krancore.komendy.ban: true
+      krancore.komendy.banip: true
+      krancore.komendy.tempban: true
+      krancore.komendy.tempbanip: true
+      krancore.komendy.unban: true
+      krancore.komendy.mute: true
+      krancore.komendy.tempmute: true
+      krancore.komendy.tempmuteip: true
+      krancore.komendy.unmute: true
+      krancore.chatcooldown.bypass: true
+      krancore.chatcooldown.reload: true
+      krancore.invsee.use: true
+      krancore.invsee.edit: true
+      krancore.dajitemy.daj: true
+      krancore.dajitemy.admin: true
+      krancore.betatesty.admin: true
+      krancore.addcommand.admin: true
+      krancore.sprawdzanie.sprawdz: true
+      krancore.sprawdzanie.ustaw: true
+      krancore.backup.nadaj: true
+      krancore.backup.odbierz: true
+      krancore.backup.verify: true
+      krancore.backup.verify.bypass: true
+      krancore.backup.history: true
+      krancore.backup.alerts: true
+      krancore.awansuj.use: true
+      krancore.awansuj.bypass: true

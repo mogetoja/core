@@ -1,0 +1,8 @@
+# Czas cooldownu w sekundach (mozna uzywac ulamkow, np. 2.5)
+cooldown-seconds: 3
+
+# Wiadomosc wysylana graczowi. {time} = ile sekund jeszcze zostalo.
+message: "&cPoczekaj jeszcze &e{time}&c sek. przed wyslaniem wiadomosci!"
+
+# Permisja pomijajaca cooldown
+bypass-permission: "krancore.chatcooldown.bypass"

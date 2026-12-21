@@ -1,0 +1,13 @@
+# Napis pod nazwa serwera na liscie serwerow (MOTD). Dwie linie.
+# Kolory: &c, &l itd. oraz hex &#RRGGBB (tak jak w prefiksach LuckPerms).
+# Po zmianie zrestartuj serwer.
+motd:
+  linia1: "&#FF0000&lTWOJ SERWER &7- &fwitamy!"
+  linia2: "&7Zapraszamy na najlepszy serwer"
+
+# Limit rang: gracz nie moze nadac rangi wyzszej niz jego wlasna (/awansuj, /degraduj oraz
+# /lp user <nick> parent set|add|settrack ..., /lp user <nick> promote ...).
+# Wyjatek: konsola i gracze z uprawnieniem awansuj.bypass (daj je tylko wlascicielom).
+# Sciezki objete limitem; pusta lista = wszystkie sciezki, np. sciezki: [staff]
+limit:
+  sciezki: []
