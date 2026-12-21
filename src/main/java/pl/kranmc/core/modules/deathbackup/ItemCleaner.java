@@ -49,7 +49,7 @@ public class ItemCleaner {
         if (meta == null) {
             return copy;
         }
-        meta.getPersistentDataContainer().set(this.key, PersistentDataType.LONG, (Object)deathId);
+        meta.getPersistentDataContainer().set(this.key, PersistentDataType.LONG, deathId);
         copy.setItemMeta(meta);
         return copy;
     }
