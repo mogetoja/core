@@ -3,6 +3,8 @@ on:
   push:
   pull_request:
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -18,3 +20,10 @@ jobs:
         with:
           name: KranMCCore
           path: target/KranMCCore-*.jar
+      - name: Publish latest release
+        if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete latest --yes --cleanup-tag || true
+          gh release create latest target/KranMCCore-*.jar --title "KranMC Core (latest)" --notes "Jar zbudowany automatycznie z ostatniego commita na main."
