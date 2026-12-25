@@ -1,0 +1,65 @@
+# Eventowki: Excalibur, Lizak, Rog jednorozca, Wiertlo
+# Itemy dajesz komenda /eventowka <excalibur|lizak|rog|wiertlo> [gracz] [ilosc]
+# custom-model-data: 0 = brak, wpisz numer swojego modelu z resource packa
+
+itemy:
+  excalibur:
+    material: NETHERITE_SWORD
+    nazwa: "&6&lExcalibur"
+    custom-model-data: 0
+    # Calkowite obrazenia miecza (ustaw tyle, ile ma Twoj najlepszy miecz, np. 67)
+    obrazenia: 67
+    # Szybkosc ataku (zwykly miecz ma 1.6, wyzej = szybciej)
+    szybkosc-ataku: 2.0
+    # Po tylu zabojstwach Excalibur bije mocniej o "bonus-obrazen"
+    max-kille: 100
+    bonus-obrazen: 1
+    # false = licza sie tylko zabojstwa graczy
+    liczy-moby: false
+  lizak:
+    material: SUGAR
+    nazwa: "&d&lLizak"
+    custom-model-data: 0
+    poziom-speed: 2        # Speed II
+    czas-sekund: 30
+    cooldown-sekund: 0
+  rog:
+    material: GOLDEN_AXE
+    nazwa: "&5&lRog Jednorozca"
+    custom-model-data: 0
+    # true = drewno i pajeczyny niszczy natychmiast
+    natychmiastowe-niszczenie: true
+  wiertlo:
+    material: NETHERITE_PICKAXE
+    nazwa: "&b&lWiertlo"
+    custom-model-data: 0
+    # Po ilu minutach zniszczony blok wraca na miejsce
+    czas-minut: 10
+    natychmiastowe-niszczenie: true
+    # Tych blokow wiertlo nie zniszczy
+    zablokowane:
+      - BEDROCK
+      - BARRIER
+      - END_PORTAL
+      - END_PORTAL_FRAME
+      - END_GATEWAY
+      - NETHER_PORTAL
+      - REINFORCED_DEEPSLATE
+      - COMMAND_BLOCK
+      - CHAIN_COMMAND_BLOCK
+      - REPEATING_COMMAND_BLOCK
+      - STRUCTURE_BLOCK
+      - JIGSAW
+
+wiadomosci:
+  dano: "&aDano &e%ilosc%x %item% &adla &e%gracz%&a."
+  dostales: "&aOtrzymales: &e%item%"
+  nie-ma-gracza: "&cNie ma takiego gracza online."
+  nie-ma-itemu: "&cNieznany item. Dostepne: &e%lista%"
+  uzycie-daj: "&cUzycie: /eventowka <%lista%> [gracz] [ilosc]"
+  uzycie-exca: "&cUzycie: /ustawexca <liczba killi> (trzymaj Excalibur w rece)"
+  nie-exca: "&cMusisz trzymac Excalibur w rece."
+  exca-ustawiono: "&aUstawiono Excalibur na &e%kille% &akilli."
+  lizak: "&dSmaczny lizak! &7Speed %poziom% na %czas%s."
+  lizak-cooldown: "&cLizak mozesz zjesc ponownie za %sek%s."
+  tylko-gracz: "&cTa komenda jest tylko dla graczy."

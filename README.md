@@ -25,6 +25,7 @@ Config kazdego modulu: `plugins/KranMCCore/<modul>/config.yml`.
 | `sprawdzanie` | `/sprawdz /ustawmiejscesprawdzania /ustawczasbana /ustawmiejsceczystego` |
 | `deathbackup` | `/backup /backup-odbierz /backup-verify /backup-history` |
 | `awans` | `/awansuj /degraduj` (wymaga LuckPerms) |
+| `eventowki` | `/eventowka /ustawexca` - Excalibur (rosnie z killami), Lizak (Speed II), Rog jednorozca (drewno i pajeczyny), Wiertlo (blok wraca po 10 min) |
 | `sety` | `/ulepsz /ustawmaxseta` - gwiazdki 1-15, statystyki, bonus za pelny set (Vault opcjonalnie) |
 
 ## Permisje
@@ -78,6 +79,8 @@ Wszystkie permisje maja prefiks `krancore.` + dawna nazwa permisji. `krancore.*`
 
 | `krancore.sety.ulepsz` | - | wszyscy | /ulepsz |
 | `krancore.sety.admin` | - | OP | /ustawmaxseta |
+
+| `krancore.eventowki.admin` | - | OP | /eventowka, /ustawexca |
 
 Uwaga: jesli nadawales stare permisje w LuckPerms, trzeba je podmienic na nowe (np. `komendy.tp` -> `krancore.komendy.tp`). W `modules/chatcooldown/config.yml` klucz `bypass-permission` tez wskazuje na `krancore.chatcooldown.bypass`.
 

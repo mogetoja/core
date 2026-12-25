@@ -185,7 +185,7 @@ public final class SetyModule extends ModuleBase implements CommandExecutor, Lis
         int slot = 0;
         for (int idx : order) {
             ItemStack it = p.getInventory().getItem(idx);
-            if (it == null || Part.of(it.getType()) == null || slot >= 54) {
+            if (it == null || Part.of(it.getType()) == null || slot >= 54 || isEventItem(it)) {
                 continue;
             }
             menu.inventory.setItem(slot, display(it));
@@ -193,6 +193,12 @@ public final class SetyModule extends ModuleBase implements CommandExecutor, Lis
             slot++;
         }
         return slot > 0;
+    }
+
+    /** Eventowki (Excalibur, rog, wiertlo) nie sa ulepszane gwiazdkami. */
+    private boolean isEventItem(ItemStack it) {
+        return it.hasItemMeta() && it.getItemMeta().getPersistentDataContainer()
+            .has(new NamespacedKey(core(), "event_item"), org.bukkit.persistence.PersistentDataType.STRING);
     }
 
     private ItemStack display(ItemStack real) {

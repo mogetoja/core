@@ -11,3 +11,4 @@ moduly:
   deathbackup: true   # /backup ...
   awans: true         # /awansuj /degraduj (wymaga LuckPerms)
   sety: true          # /ulepsz /ustawmaxseta - gwiazdki, ulepszanie ekwipunku, set maksymalny
+  eventowki: true     # /eventowka /ustawexca - Excalibur, Lizak, Rog jednorozca, Wiertlo

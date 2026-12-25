@@ -202,6 +202,14 @@ commands:
     description: Zapisz zalozona zbroje i bron jako set maksymalny
     usage: /ustawmaxseta
     permission: krancore.sety.admin
+  eventowka:
+    description: Daj eventowke (Excalibur, Lizak, Rog, Wiertlo)
+    usage: /eventowka <excalibur|lizak|rog|wiertlo> [gracz] [ilosc]
+    permission: krancore.eventowki.admin
+  ustawexca:
+    description: Ustaw liczbe zabojstw Excalibura w rece
+    usage: /ustawexca <kille>
+    permission: krancore.eventowki.admin
 permissions:
   krancore.komendy.tp:
     description: Uzywanie /tp
@@ -336,6 +344,9 @@ permissions:
   krancore.sety.admin:
     description: Pozwala uzywac /ustawmaxseta
     default: op
+  krancore.eventowki.admin:
+    description: Pozwala dawac eventowki i ustawiac kille Excalibura
+    default: op
   krancore.*:
     description: Wszystkie permisje KranMC Core
     default: op
@@ -385,3 +396,4 @@ permissions:
       krancore.awansuj.bypass: true
       krancore.sety.ulepsz: true
       krancore.sety.admin: true
+      krancore.eventowki.admin: true
