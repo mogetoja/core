@@ -34,6 +34,7 @@ public final class KranMCCore extends JavaPlugin {
         {"sprawdzanie", "pl.kranmc.core.modules.sprawdzanie.SprawdzaniePlugin", "Sprawdzanie", ""},
         {"deathbackup", "pl.kranmc.core.modules.deathbackup.DeathBackupPlugin", "DeathBackup", ""},
         {"awans", "pl.kranmc.core.modules.awans.AwansPlugin", "AwansTitle", "LuckPerms"},
+        {"sety", "pl.kranmc.core.modules.sety.SetyModule", "Sety", ""},
     };
 
     private final Map<String, ModuleBase> loaded = new LinkedHashMap<>();

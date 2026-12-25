@@ -6,6 +6,7 @@ author: KranMC
 description: KranMC Core - komendy, bany, backupy, awanse i reszta w jednym pluginie
 softdepend:
 - LuckPerms
+- Vault
 loadbefore:
 - Essentials
 - EssentialsX
@@ -193,6 +194,14 @@ commands:
     description: Degraduje gracza na wybrana nizsza range i pokazuje title
     usage: /degraduj <nick> <ranga>
     permission: krancore.awansuj.use
+  ulepsz:
+    description: Ulepszanie ekwipunku gwiazdkami
+    usage: /ulepsz
+    permission: krancore.sety.ulepsz
+  ustawmaxseta:
+    description: Zapisz zalozona zbroje i bron jako set maksymalny
+    usage: /ustawmaxseta
+    permission: krancore.sety.admin
 permissions:
   krancore.komendy.tp:
     description: Uzywanie /tp
@@ -321,6 +330,12 @@ permissions:
   krancore.awansuj.bypass:
     description: Zwalnia z limitu rang (mozna nadawac rangi wyzsze od swojej) - tylko dla wlascicieli
     default: false
+  krancore.sety.ulepsz:
+    description: Pozwala uzywac /ulepsz
+    default: true
+  krancore.sety.admin:
+    description: Pozwala uzywac /ustawmaxseta
+    default: op
   krancore.*:
     description: Wszystkie permisje KranMC Core
     default: op
@@ -368,3 +383,5 @@ permissions:
       krancore.backup.alerts: true
       krancore.awansuj.use: true
       krancore.awansuj.bypass: true
+      krancore.sety.ulepsz: true
+      krancore.sety.admin: true

@@ -1,0 +1,53 @@
+# Sety - ulepszanie ekwipunku gwiazdkami (/ulepsz) i set maksymalny (/ustawmaxseta)
+
+# Maksymalny poziom (gwiazdki)
+max-poziom: 15
+
+# vault = koszt w pieniadzach (wymaga Vault + pluginu ekonomii), brak = ulepszanie za darmo
+ekonomia: vault
+
+# Koszt ulepszenia Z danego poziomu na nastepny
+ceny:
+  1: 100
+  2: 150
+  3: 250
+  4: 300
+  5: 350
+  6: 500
+  7: 700
+  8: 1100
+  9: 1700
+  10: 2600
+  11: 4500
+  12: 7500
+  13: 13000
+  14: 25000
+
+statystyki:
+  # Zbroja: punkty Ochrony i Niezniszczalnosci na poziom (poziom 15 = 30 punktow)
+  ochrona-na-poziom: 2
+  niezniszczalnosc-na-poziom: 2
+  # Kazdy punkt Ochrony ze wszystkich czesci zbroi zmniejsza obrazenia o tyle procent
+  ochrona-redukcja-procent-na-punkt: 0.25
+  max-redukcja-procent: 60
+  # Kazdy punkt Niezniszczalnosci to tyle procent szansy, ze czesc zbroi nie straci wytrzymalosci
+  niezniszczalnosc-szansa-procent-na-punkt: 3.0
+  # Miecz: ile procent wiecej obrazen na poziom
+  miecz-obrazenia-procent-na-poziom: 4
+  # Kilof (rudy) i siekiera (drewno): mnoznik dropu = 1 + wartosc * poziom (poziom 5 = x2,0)
+  mnoznik-dropu-na-poziom: 0.2
+
+# Bonus za 4 czesci zbroi na maksymalnym poziomie
+bonus-pelnego-setu:
+  sila: 1          # poziom efektu sila (0 = wylaczone)
+  dodatkowe-serca: 2
+
+wiadomosci:
+  brak-itemow: "&cNie masz zadnych itemow do ulepszenia (zbroja, miecz, kilof, siekiera)."
+  maks: "&6Ten item ma juz maksymalny poziom."
+  brak-pieniedzy: "&cNie stac Cie. Cena: &e%cena%"
+  brak-ekonomii: "&cEkonomia (Vault) nie jest dostepna - zglos to administracji."
+  ulepszono: "&aUlepszono do poziomu &e%poziom%&a za &e%cena%&a."
+  set-zapisany: "&aZapisano maksymalny set: &e%czesci%"
+  set-pusty: "&cZaloz zbroje i wez do ekwipunku miecz, kilof lub siekiere."
+  tylko-gracz: "&cTa komenda jest tylko dla graczy."

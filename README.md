@@ -25,6 +25,7 @@ Config kazdego modulu: `plugins/KranMCCore/<modul>/config.yml`.
 | `sprawdzanie` | `/sprawdz /ustawmiejscesprawdzania /ustawczasbana /ustawmiejsceczystego` |
 | `deathbackup` | `/backup /backup-odbierz /backup-verify /backup-history` |
 | `awans` | `/awansuj /degraduj` (wymaga LuckPerms) |
+| `sety` | `/ulepsz /ustawmaxseta` - gwiazdki 1-15, statystyki, bonus za pelny set (Vault opcjonalnie) |
 
 ## Permisje
 Wszystkie permisje maja prefiks `krancore.` + dawna nazwa permisji. `krancore.*` daje wszystko.
@@ -74,6 +75,9 @@ Wszystkie permisje maja prefiks `krancore.` + dawna nazwa permisji. `krancore.*`
 | `krancore.backup.alerts` | `backup.alerts` | OP | Widzi na czacie informacje o nadaniach, odbiorach i weryfikacjach backupow |
 | `krancore.awansuj.use` | `awansuj.use` | OP | Pozwala uzywac /awansuj i /degraduj |
 | `krancore.awansuj.bypass` | `awansuj.bypass` | nikt | Zwalnia z limitu rang (mozna nadawac rangi wyzsze od swojej) - tylko dla wlascicieli |
+
+| `krancore.sety.ulepsz` | - | wszyscy | /ulepsz |
+| `krancore.sety.admin` | - | OP | /ustawmaxseta |
 
 Uwaga: jesli nadawales stare permisje w LuckPerms, trzeba je podmienic na nowe (np. `komendy.tp` -> `krancore.komendy.tp`). W `modules/chatcooldown/config.yml` klucz `bypass-permission` tez wskazuje na `krancore.chatcooldown.bypass`.
 
